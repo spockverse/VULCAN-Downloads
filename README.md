@@ -7,7 +7,7 @@
 <p align="center">Turn an image into an animated 3D preview. Shape its depth, adjust the lighting, and refine the background cutout.</p>
 
 <p align="center">
-  <a href="https://github.com/spockverse/spockverse-VULCAN-Downloads/releases/latest"><strong>Download for Windows</strong></a>
+  <a href="https://raw.githubusercontent.com/spockverse/spockverse-VULCAN-Downloads/main/VULCAN-Setup.exe"><strong>Download for Windows</strong></a>
   &nbsp;·&nbsp;
   <a href="#install-on-windows">Installation</a>
   &nbsp;·&nbsp;
@@ -16,10 +16,9 @@
 
 ## Install on Windows
 
-1. Open the [latest release](https://github.com/spockverse/spockverse-VULCAN-Downloads/releases/latest).
-2. Under **Assets**, download **`VULCAN-Setup.exe`**.
-3. Open the installer from your **Downloads** folder and follow the setup prompts.
-4. After setup finishes, open **VULCAN by SPOCK** from the Windows Start menu.
+1. Download [`VULCAN-Setup.exe`](https://raw.githubusercontent.com/spockverse/spockverse-VULCAN-Downloads/main/VULCAN-Setup.exe). If your browser asks where to save it, choose **Downloads**.
+2. Open **`VULCAN-Setup.exe`** and follow the setup prompts.
+3. After setup finishes, open **VULCAN by SPOCK** from the Windows Start menu.
 
 ## Make your first 3D preview
 
@@ -29,10 +28,16 @@
 
 ## Verify your download
 
-To check that the file matches the published installer, run this command in PowerShell from the folder containing the download. Compare the result with the SHA-256 in the [release notes](https://github.com/spockverse/spockverse-VULCAN-Downloads/releases/latest).
+To check that the file matches the published installer, run this command in PowerShell from the folder containing the download. Compare the result with the expected SHA-256 below.
 
 ```powershell
 Get-FileHash .\VULCAN-Setup.exe -Algorithm SHA256
+```
+
+**Expected SHA-256**
+
+```text
+b851b78e4f05d7ce2ba656062c645ada243e27842586776ec49a033ac6281647
 ```
 
 ## Need help?
