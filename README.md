@@ -7,16 +7,20 @@
 <p align="center">Turn an image into an animated 3D preview. Shape its depth, adjust the lighting, and refine the background cutout.</p>
 
 <p align="center">
-  <a href="https://github.com/spockverse/VULCAN/releases/tag/v0.1.1"><strong>Windows Preview Release</strong></a>
+  <a href="https://github.com/spockverse/spockverse-VULCAN-Downloads/releases/tag/v0.1.1"><strong>Windows Preview Release</strong></a>
   &nbsp;·&nbsp;
   <a href="#install-on-windows">Installation</a>
   &nbsp;·&nbsp;
   <a href="#make-your-first-3d-preview">Quick start</a>
 </p>
 
+## About VULCAN
+
+VULCAN by SPOCK is a Windows app for making animated 3D graphics from still images. Import an image, adjust its extrusion depth and lighting, then preview the rotation and export an animated GIF. Background cutout controls help isolate subjects from plain backgrounds.
+
 ## Install on Windows
 
-1. Download [`VULCAN-Setup.exe`](https://github.com/spockverse/VULCAN/releases/download/v0.1.1/VULCAN-Setup.exe). If your browser asks where to save it, choose **Downloads**.
+1. Download [`VULCAN-Setup.exe`](https://github.com/spockverse/spockverse-VULCAN-Downloads/releases/download/v0.1.1/VULCAN-Setup.exe). If your browser asks where to save it, choose **Downloads**.
 2. Open **`VULCAN-Setup.exe`** and follow the setup prompts.
 3. After setup finishes, open **VULCAN by SPOCK** from the Windows Start menu.
 
